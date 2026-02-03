@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3%;
+    background-color: #f4f4f4;
+}
+.image{
+    position: relative;
+    background-color: aqua;
+    height: 150px;
+    width: 150px;
+    padding: 0px;
+    border-radius: 50%;
+}
+.image .profile-pic{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.profile-pic .id-pic{
+    border-radius: 50%;
+    height: 145px;
+    width: 145px;
+    margin-top: 2px;
+}
+.profile-card{
+    background-color: #FEFEFE;
+    width: 350px;
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    padding: 20px;
+    border-radius: 30px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+
+}
+.txt{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.txt >p{
+    font-size: 18px;
+}
+.icons .icn{
+    gap: 30px;
+    font-size: 25px;
+    width: 40px;
+    cursor: pointer;
+}
+.btns{
+    padding: 20px;
+}
+.btns >button{
+    height: 35px;
+    width: 110px;
+    border-radius: 40px;
+    font-size: 15px;
+    background-color: #3F72EC;
+    color: white;
+    border: none;
+    cursor: pointer;
+    
+}
+.btns >button:hover{
+    background-color: #7e9fec;
+}
+.btns >button:active{
+    background-color: #aabeeb;
+}
+.analytics{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 10px;
+
+}
+.analytics .data{
+    border-right: 1px solid #a2a0a0;
+    padding-right: 10px;
+}
